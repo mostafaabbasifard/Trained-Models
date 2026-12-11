@@ -2,7 +2,7 @@
   "type": "micro",
   "wake_word": "OK lexi",
   "author": "Stuart Langley",
-  "website": "https://github.com/boulderstu1/Trained-Models",
+  "website": "https://github.com/mostafaabbasifard/Trained-Models",
   "model": "OK_LEXI.tflite",
   "trained_languages": ["en"],
   "version": 2,
